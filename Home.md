@@ -25,5 +25,6 @@ If for some reason you aren't able to install p5.serialport via "sudo" then you 
 and then to run it:
 
 `cd node_modules/p5.serialserver/`
+
 `./startserver.js`
 
