@@ -1,4 +1,4 @@
-This document describes the work that was done for Google Summer of Code 2019.
+This document is a summary of the work that was done for Google Summer of Code 2019.
 
 Student: Jiwon Shin ([@js6450](https://github.com/js6450))
 
