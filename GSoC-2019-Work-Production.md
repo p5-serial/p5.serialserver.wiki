@@ -35,6 +35,6 @@ Organization: [Processing Foundation](https://processingfoundation.org/)
   * API documentation re-written for new updates to p5.serialport
 * Added code examples to p5 web editor for users to quickly test p5.serialport and p5.serialcontrol application
 
-# Work that needs to be done
+# Potential Areas for Future Development
 * Research about potential solution for HTTPS access for remote connection
-* 
+* Generating p5.js code on the p5 web editor instead of doing so inside of the p5.serialcontrol application
