@@ -6,7 +6,7 @@ Mentor: Shawn Van Every ([@vanevery](https://github.com/vanevery))
 
 Organization: [Processing Foundation](https://processingfoundation.org/)
 
-#Project Links:
+# Project Links:
 * [p5.serialport](https://github.com/p5-serial/p5.serialport) - A p5.js library that enables communication between your p5 sketch and Arduino (or another serial enabled device).
 * [p5.serialcontrol](https://github.com/p5-serial/p5.serialcontrol) - GUI (Electron) application for use with p5.serialport
 * [API Documentation Website](https://p5-serial.github.io/) - API documentation for p5.serialport
